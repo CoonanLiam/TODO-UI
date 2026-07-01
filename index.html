@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODO App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="app-header">
+      <h1>TODO</h1>
+      <p class="subtitle">Deine Aufgaben</p>
+    </header>
+
+    <main>
+      <form class="todo-form" id="todo-form">
+        <input
+          type="text"
+          id="todo-input"
+          class="todo-input"
+          placeholder="Neue Aufgabe eingeben..."
+          autocomplete="off"
+          required
+        >
+        <button type="submit" class="btn-add">
+          <span class="plus-icon">+</span>
+        </button>
+      </form>
+
+      <section class="todo-stats" id="todo-stats">
+        <span><strong id="remaining-count">0</strong> offen</span>
+        <span><strong id="total-count">0</strong> gesamt</span>
+      </section>
+
+      <ul class="todo-list" id="todo-list"></ul>
+
+      <div class="empty-state" id="empty-state">
+        <p>Keine Aufgaben vorhanden</p>
+        <p class="empty-hint">Füge eine neue Aufgabe hinzu!</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
